@@ -1,0 +1,3 @@
+The user requirement for the web application for the Ashesi Health Clinic is to track patients’ records.
+The functional requirement that is being implemented is to view the patient’s records. The patient’s records will include the patient’s personal information as well as the history of the patient’s visits to the clinic which are inserted by the nurse only. 
+When the user logs in to the application, the searchpage comes up with the list of the patients being displayed. The list of the patients will also include their respective personal information. There will also be a search box where only the patient's ID will be entered in and the search button is clicked. The page would then return the diagnosis records which are assigned to that specific patient's ID. 
