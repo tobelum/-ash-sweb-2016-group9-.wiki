@@ -1,0 +1,4 @@
+# Functional Requirement: View Patient Diagnosis
+
+This functional requirement is essentially to view a patient's history (diagnosis). It features the diagnosis date, the temperature ,sp02 , pulse , blood pressure and complaints of the patient ,the treatment given and the remarks fo the nurse who attended to the patient. 
+To view the history of a specific patient, the user (in this case, the nurse) would click on the view history button displayed in the column of that patient. This will automatically display a pop-up with the diagnosis table of that specific patient. Alternatively, the nurse could enter the patient's id into the searchbox and click search to view the diagnossi table of the patient in a pop-up.
